@@ -1,0 +1,22 @@
+git config --global user.name "john12"
+git config --global user.email "john12@gmail.com"
+
+Creating commands :-
+
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin "url"
+git push -u origin main
+
+Updating commands :-
+
+cd your_repo
+git status
+git add .
+git add filename or foldername/
+git commit -m "commit name"
+git pull origin main
+git push origin main
+git branch
